@@ -1,0 +1,13 @@
+# Core AI Framework
+langchain~=1.2.13
+langchain-openai~=1.1.12
+langchain-community~=0.4.1
+
+# Vector Search & Data Processing
+faiss-cpu>=1.13.2
+pypdf>=6.5.0
+pandas>=2.3.3
+
+# App UI & Environment
+streamlit>=1.55.0
+python-dotenv>=1.2.1
